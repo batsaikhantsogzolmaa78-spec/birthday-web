@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday 🎉</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+
+      /* ✅ Background image */
+      background-image: url('https://i.pinimg.com/736x/44/be/07/44be073f6fbfa59e9dfbeac70e597f44.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.9); /* slightly transparent for readability */
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      max-width: 400px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+    }
+
+    p {
+      font-size: 1.2rem;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 10px;
+      background: #8395f8;
+      color: white;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <h1>🎂 Үнсэлцье, хайрт минь</h1>
+    <p id="message">Click for a surprise 💖</p>
+    <button onclick="showMessage()">Click Me</button>
+  </div>
+
+  <!-- 🎵 Hidden YouTube background music -->
+  <iframe id="musicFrame" width="0" height="0"
+    src=""
+    frameborder="0"
+    allow="autoplay">
+  </iframe>
+
+  <script>
+    function showMessage() {
+      document.getElementById("message").innerText =
+        "Есөн шид нь бүрдсэн ерөөс элдэвтэй, Ерэн насыг зооголж яваа Угаас ухаант, Уужуу сэтгэлт хайрт чамдаа энэ өдрийн мэндийг айлтгаж, энэхэн хорвоод мэндэлж эргэн тойрондоо гэрэл, инээд хөөрөө өөд өөд нь цацруулж байг гээд тэвэр дүүрэн тэврэлтийг СЭРЭЛ ИХТ СЕКСИ найзаас нь хүргэж байна<3 ";
+
+      // 🎵 Start music after click (required by browser)
+      document.getElementById("musicFrame").src =
+        "https://www.youtube.com/embed/jZyAB2KFDls?autoplay=1&loop=1&playlist=jZyAB2KFDls";
+    }
+  </script>
+
+</body>
+</html>
